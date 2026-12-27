@@ -5,7 +5,7 @@
 # We took out the bits we need to lookup the headers from:
 # https://github.com/rails/rails/blob/master/actionpack/lib/action_dispatch/http/headers.rb
 #
-# We didn't want to include actionpack as a dependency of the library as it brings in alot of
+# We didn't want to include actionpack as a dependency of the library as it brings in a lot of
 # other dependencies.
 
 module JWTSignedRequest

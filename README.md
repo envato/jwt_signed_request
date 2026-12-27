@@ -235,7 +235,7 @@ class Server < Sinatra::Base
  end
 ```
 
-## Backwards Compability
+## Backwards Compatibility
 
 Please note that the way we sign and verify requests has changed in version 2.x.x. For documentation on how to use older versions please look [here](https://github.com/envato/jwt_signed_request/blob/master/VERSION_1.md).
 
