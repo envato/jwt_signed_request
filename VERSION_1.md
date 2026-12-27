@@ -2,7 +2,7 @@
 
 Below is the documentation on how to use the gem for version 1.x.x
 
-Please note that we are only supporting this functionaility for next first few releases of version 2.x.x
+Please note that we are only supporting this functionality for next first few releases of version 2.x.x
 Look (over for details of new API)[https://github.com/envato/jwt_signed_request/blob/master/README.md].
 
 ## Signing Requests

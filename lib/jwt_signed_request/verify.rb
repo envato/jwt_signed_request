@@ -10,7 +10,7 @@ module JWTSignedRequest
       new(**args).call
     end
 
-    # TODO: secret_key & algorithm is deprecated and will be removed in future.
+    # TODO: secret_key & algorithm are deprecated and will be removed in future.
     # For now we will support its functionality
     def initialize(request:, secret_key: nil, algorithm: nil, leeway: nil, key_store_id: nil)
       @request = request
